@@ -1,0 +1,21 @@
+Table=>
+tables are used to represent real life table data.
+<tr>=>used to display table row.
+<td>=>used to display table data.
+<th>=>used to display table header.
+
+
+Caption in tables=>
+<caption> any thing</caption>
+
+
+thead & tbody in table[table head and table body]
+<thead> to warp table head.
+<tbody> to warp table body. 
+    
+colspan=> merging of col.
+rowspan=> merging of row
+
+form=> collection of data.
+Action in form=> action attribute is used to define what action needs to be performed when a form submit.
+<form action="/action.php"> 
