@@ -58,7 +58,6 @@ This repository serves as a learning resource and portfolio showcasing practical
 - 🎯 JavaScript Mini Projects
 - 📱 UI Components
 
-*(Update this section based on the projects available in your repository.)*
 
 ---
 
